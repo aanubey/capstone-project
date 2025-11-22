@@ -35,5 +35,24 @@
             <a href="#">contact us</a>
             <a href="#">gallery</a>
         </div>
+        <section>
+            <img class="myslides" src="Bill-Gates-2011.jpg" style="height: 500px;">
+            <img class="myslides" src="image_2.jpg" style="height: 500px;">
+        </section>
+        <script>
+            var myindex=0;
+            carousel();
+            function carousel() {
+                var i;
+                var x=document.getElementsByClassName("myslides");
+                for (let i = 0; i < x.length; i++) {
+                    x[i].style.display="none";
+                }
+                myindex++;
+                if (myindex > x.length){myindex=1}
+                x[myindex-1].style.display="block";
+                setTimeout(carousel,3000)
+            }
+        </script>
     </body>
 </html>
